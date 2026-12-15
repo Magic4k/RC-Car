@@ -36,6 +36,9 @@
   <img src="./Pictures/Real%20time%20hardware.png" alt="RC Car Full Setup" width="48%" />
 </p>
 
+## Documentation
+- [Full Microprocessors Course Project Report (PDF)](./Microprocessors%20Course%20Project%20Report.pdf)
+
 ## Team Members
 - Mahmoud Ashraf Gad
 - Amr Hossam Mohamed Younis
